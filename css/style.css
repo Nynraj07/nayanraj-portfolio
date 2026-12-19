@@ -7,3 +7,156 @@ body.light-theme{--bg:#f6f7fb;--surface:#fff;--surface-2:#eef1f8;--text:#171a2a;
 @media(max-width:700px){.container{width:min(100% - 36px,540px)}.section{padding:78px 0}.nav{height:68px}.menu-toggle{display:grid;margin-left:auto;margin-right:10px}.theme-toggle{width:38px;height:38px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 22px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links>a{padding:12px 3px}.nav-cta{justify-content:center;margin-top:8px}.hero{display:flex;flex-direction:column;align-items:flex-start;min-height:auto;padding-top:75px;padding-bottom:100px;gap:25px}.hero h1{font-size:67px;letter-spacing:-4px}.hero-description{font-size:14px}.hero-visual{width:100%;height:370px;transform:scale(.92);transform-origin:center}.orbit-one{width:390px}.orbit-two{width:330px}.profile-card{max-width:360px}.chip-java{right:0}.chip-spring{left:0}.scroll-cue{bottom:25px}.about-grid{grid-template-columns:1fr;gap:32px}.about-stats{gap:10px}.stat-card{min-height:130px;padding:16px}.skills-grid{grid-template-columns:1fr}.skill-panel:last-child{grid-column:auto}.section-heading-row{align-items:flex-start;gap:15px;flex-direction:column}.project-count{margin:0}.project-grid{grid-template-columns:1fr}.project-art{height:190px}.project-content p{min-height:0}.journey-grid{grid-template-columns:1fr;gap:25px}.contact-card{padding:55px 20px}.contact-details{gap:15px}.contact-divider{display:none}.footer{height:auto;min-height:90px;gap:15px;flex-wrap:wrap;padding:20px 0}.footer p{order:3;width:100%;text-align:center}}
 @media(max-width:390px){.hero h1{font-size:57px}.hero-visual{transform:scale(.82);width:115%;margin-left:-7.5%}.hero-actions .button{padding:12px 14px}.about-stats{grid-template-columns:1fr 1fr}.contact-card h2{font-size:31px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+
+/* =====================================
+   COMPACT & ATTRACTIVE DEVELOPER CARD
+===================================== */
+
+.profile-card {
+  width: min(390px, 100%);
+  border-radius: 20px;
+  transform: rotate(-1deg);
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.38),
+    0 0 45px rgba(119, 94, 255, 0.16);
+}
+
+.profile-top {
+  height: 42px;
+  padding: 0 16px;
+}
+
+.code-window {
+  padding: 19px 21px 17px !important;
+  font-size: 12px;
+  line-height: 1.5 !important;
+}
+
+.code-window p {
+  margin: 5px 0 !important;
+  line-height: 1.5 !important;
+  white-space: normal;
+}
+
+/* Developer Name */
+
+.developer-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: #ffffff;
+  margin: 0 0 3px !important;
+  line-height: 1.2 !important;
+}
+
+.developer-role {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #aab5cc;
+  margin: 3px 0 12px !important;
+  line-height: 1.5 !important;
+}
+
+/* Section Divider */
+
+.developer-divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 12px 0;
+}
+
+/* Tech Stack */
+
+.code-window .code-purple {
+  color: #c29aff;
+  font-weight: 700;
+}
+
+.code-window .code-orange {
+  color: #ffc77d;
+}
+
+/* Education and Learning */
+
+.developer-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #c5cde0;
+  margin: 9px 0;
+  line-height: 1.4;
+}
+
+.developer-info i {
+  width: 15px;
+  height: 15px;
+  color: #a78bfa;
+  flex-shrink: 0;
+}
+
+/* Bottom Status */
+
+.code-window .code-output {
+  margin-top: 13px;
+  padding-top: 11px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+/* Floating Chips */
+
+.floating-chip {
+  padding: 9px 13px;
+  font-size: 11px;
+  border-radius: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+
+  .profile-card {
+    width: min(360px, 100%);
+    transform: rotate(0deg);
+  }
+
+  .code-window {
+    padding: 17px 19px 15px !important;
+  }
+
+  .developer-name {
+    font-size: 25px;
+  }
+
+  .developer-info {
+    font-size: 10px;
+  }
+
+}
+
+@media (max-width: 390px) {
+
+  .profile-card {
+    width: 100%;
+  }
+
+  .code-window {
+    padding: 15px !important;
+  }
+
+  .developer-name {
+    font-size: 23px;
+  }
+
+  .floating-chip {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+
+}
